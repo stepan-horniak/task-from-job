@@ -1,0 +1,34 @@
+:root {
+  --mainColor: #e2dede;
+  --lightMainColor: #c8c7c7;
+  --backgroundMainColor: #01041c;
+  --blackColor: #000;
+  --whiteColor: #fff;
+
+  --backgroundButtonColor: #eb3a3a;
+  --backgroundMainButtonColor: #e7c953;
+
+  --titleColor: #fff;
+  --accentTextColor: #00aaff;
+
+  --borderColor: #2b2d38;
+  --lightBackgroundColor: #1d202b;
+  --backgroundColor: #13141b;
+
+  --hoverColor: #bbb5b5;
+  --hoverBackgroundMainButtonColor: #eec72a;
+  --hoverBackgroundButtonColor: #a72e2e;
+
+  --backgroundGradientColor: linear-gradient(
+    to right,
+    #021622 0%,
+    #11141a 50%,
+    #1c0b0d 100%
+  );
+  --backgroundGradientReverseColor: linear-gradient(
+    to right,
+    #1c0b0d 0%,
+    #11141a 50%,
+    #021622 100%
+  );
+}

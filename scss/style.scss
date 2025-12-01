@@ -1,0 +1,51 @@
+@use "sass:math";
+
+//==============function============
+@function toRem($px, $rem: 16) {
+  @return math.div($px, $rem) * 1rem;
+}
+@function toEm($px, $em: 16) {
+  @return math.div($px, $em) * 1em;
+}
+//===============================
+[class*="__container"] {
+  max-width: toRem(1270);
+  margin: 0 auto;
+  padding-left: toRem(15);
+  padding-right: toRem(15);
+}
+body {
+  font-family: "Montserrat";
+  font-weight: 400;
+  background-color: var(--backgroundMainColor);
+  color: var(--mainColor);
+  font-style: normal;
+  &.active {
+    overflow: hidden;
+  }
+  overflow: auto;
+}
+
+//=================================
+.button {
+  border-radius: toRem(12);
+  padding: toRem(15);
+  font-weight: 700;
+}
+
+.title {
+  font-size: toRem(32);
+  font-weight: 700;
+  @media (max-width: toEm(767.98)) {
+    font-size: toRem(25);
+  }
+}
+//==============================
+@import "reset";
+@import "font";
+@import "colors";
+
+@import "header";
+@import "footer";
+
+@import "page";
